@@ -7,7 +7,7 @@ import requests
 import openpyxl
 from openpyxl.utils import get_column_letter
 
-API = "https://platform-api.max.ru"   # при сбоях соединения попробуйте https://platform-api2.max.ru
+API = "https://platform-api2.max.ru"   # при сбоях соединения попробуйте https://platform-api2.max.ru
 DISK_API = "https://cloud-api.yandex.net/v1/disk"
 
 MAX_TOKEN = os.environ["MAX_BOT_TOKEN"]
